@@ -55,7 +55,7 @@
         <button type="button" class="btn btn-warning">Middle</button>
         <button type="button" class="btn btn-success">Right</button>
     </div>
-        <br>
+    <br>
     <hr>
     <!--Ejecutando una tarjeta -->
     <div class="card text-center">
@@ -76,6 +76,83 @@
             <h5 class="card-title">Special title treatment</h5>
             <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
             <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+    </div>
+    <br>
+    <hr>
+    <div class="container mt-4"> <!--12 columnas individuales-->
+        <div class="row"> <!--cada col-1 es una de las 12 partes de la fila-->
+            <div class="col-1 border">1</div>
+            <div class="col-1 border">2</div>
+            <div class="col-1 border">3</div>
+            <div class="col-1 border">4</div>
+            <div class="col-1 border">5</div>
+            <div class="col-1 border">6</div>
+            <div class="col-1 border">7</div>
+            <div class="col-1 border">8</div>
+            <div class="col-1 border">9</div>
+            <div class="col-1 border">10</div>
+            <div class="col-1 border">11</div>
+            <div class="col-1 border">12</div>
+        </div>
+        <!-- Agrupando 3 columnas -->
+        <div class="row mt-3">
+            <div class="col-4 border">columna 1</div>
+            <div class="col-4 border">columna 2</div>
+            <div class="col-4 border">columna 3</div>
+        </div>
+        <!--Agrupando 6 columnas -->
+        <div class="row mt-3">
+            <div class="col-2 border">1</div>
+            <div class="col-2 border">2</div>
+            <div class="col-2 border">3</div>
+            <div class="col-2 border">4</div>
+            <div class="col-2 border">5</div>
+            <div class="col-2 border">6</div>
+        </div>
+        <!--1 columna que abarque todo el ancho (12 columnas) -->
+        <div class="row mt-3">
+            <div class="col-12 border">fila de 12 columnas</div>
+        </div>
+    </div>
+    <br>
+    <!-- Agregar imagenes en HTML con etiqueta img -->
+    <!-- Insertamos la imagen directamente en el documento ya sea por ruta o por url -->
+    <!-- Requiere el atributo src (ruta de la iamgen) y alt (texto alternativo) -->
+
+    <br>
+    <hr>
+    <br>
+    <!-- Gallery -->
+    <div class="row">
+        <div class="col-lg-4 col-md-12 mb-4 nb-lg-0">
+        <!-- 
+            Clases Bootstrap aplicadas:
+            col-lg-4  -> En pantallas grandes (≥992 px) el elemento ocupa 4 de las 12 columnas del grid (1/3 del ancho).
+            col-md-12 -> En pantallas medianas (≥768 px) el elemento ocupa las 12 columnas (ancho completo).
+            mb-4      -> Margen inferior de tamaño 4 (~1.5rem) en todos los tamaños de pantalla.
+            mb-lg-0   -> En pantallas grandes elimina el margen inferior (sobrescribe mb-4 en ese breakpoint).
+        -->
+            <img src="./assets/akaza.jpg" class="w-100 shadow-1-strong rounded mb-4" alt="Akaza">
+        <!-- 
+            Clases Bootstrap aplicadas:
+            w-100           -> ancho del elemento al 100% del contenedor padre
+            shadow-1-strong -> sombra de nivel 1 con mayor intensidad para resaltar el elemento
+            rounded         -> esquinas redondeadas (radio estándar)
+            mb-4            -> margen inferior (aprox. 1.5rem) para separar este elemento del siguiente
+        -->
+            <img src="./assets/rengoku.jpg" class="w-100 shadow-1-strong rounded mb-4" alt="Rengoku">
+        
+        </div>
+        
+        <div class="col-lg-4 mb-lg-0">
+            <img src="./assets/tanjiro.jpg" class="w-100 shadow-1-strong rounded mb-4" alt="tanjiro">
+            <img src="./assets/nezuko.jpg" class="w-100 shadow-1-strong rounded mb-4" alt="nezuko">
+        </div>
+
+        <div class="col-lg-4 mb-lg-0">
+            <img src="./assets/zenitsu.jpg" class="w-100 shadow-1-strong rounded mb-4" alt="zenitsu">
+            <img src="./assets/inosuke.jpg" class="w-100 shadow-1-strong rounded mb-4" alt="inosuke">
         </div>
     </div>
 

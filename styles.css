@@ -2,3 +2,36 @@ body{
     background-color: rgb(24, 35, 54);
     color: white;
 }
+
+/* Agregar imagenes en CSS de fondo */
+/* Porpiedad brackground-image*/
+/* Colocamos una imagen de fondo en cualquier elemento (div, body, section) */
+
+/* body{
+    background-image: url(https://alfabetajuega.com/hero/2023/10/akaza-luna-superior-tres-despliegue-de-tecnica.jpg?width=768&aspect_ratio=16:9&format=nowebp);
+    background-size: cover;
+} */
+
+/* *Media Queries */
+
+/* ? Las media squeries permiten aplicar estilos de CSS solo cuando se cumplen ciertas condiciones del dispositivo o del a pantalla, como ancho, la orientacion o la resolucion */
+
+@media (max-width: 768px){
+    body{
+        background-color: rgb(71, 41, 62);
+    }
+}
+
+/* Estilos de color de fondo que se aplicaron cuando el ancho de la pantalla alcance 768px */
+/*?Cuando utilizarlos*/
+
+/*Diseño responsivo personalizado:
+Ajustar fuentes, márgenes o layout en tamaños de pantalla específicos.
+Ejemplo: Cambiar el tamaño del menú en pantallas de móvil.
+Cuando un framework (como Bootstrap) no cubre tu necesidad:
+Si usas Bootstrap, normalmente ya incluye media queries en sus clases (col-md, d-sm-none, etc.).
+Solo agrega tus propias media queries cuando necesitas un estilo único que el framework no ofrece.
+Optimización para dispositivos concretos:
+Orientación de pantalla (portrait/landscape).
+Alta densidad de píxeles (pantallas Retina). */
+
